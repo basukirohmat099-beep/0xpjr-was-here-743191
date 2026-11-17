@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wa Badak - Developer SHERGIO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .light-theme { background-color: #f8fafc; color: #1e293b; }
+        .dark-theme { background-color: #0f172a; color: #f8fafc; }
+    </style>
+</head>
+<body class="dark-theme min-h-screen flex justify-center items-center p-0 md:p-4 transition-colors duration-300">
+
+    <!-- CONTAINER UTAMA (BENTUK HP) -->
+    <div id="app-container" class="w-full max-w-md bg-white text-slate-800 min-h-screen md:min-h-[844px] md:rounded-[40px] shadow-2xl relative overflow-hidden flex flex-col justify-between border-0 md:border-8 border-slate-800" id="main-bg-card">
+
+        <!-- LOGIN SCREEN -->
+        <div id="login-screen" class="absolute inset-0 bg-slate-900 z-50 flex flex-col justify-center px-6 text-white">
+            <div class="text-center mb-8">
+                <div class="w-20 h-20 bg-blue-600 rounded-3xl mx-auto flex items-center justify-center shadow-lg shadow-blue-500/30 mb-4">
+                    <i class="fa-solid fa-water text-3xl text-white"></i>
+                </div>
+                <h1 class="text-2xl font-bold tracking-wider">WA BADAK</h1>
+                <p class="text-xs text-blue-400 mt-1 uppercase font-semibold tracking-widest">Developer SHERGIO</p>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-3xl border border-slate-700 space-y-4 shadow-xl">
+                <div>
+                    <label class="text-xs text-slate-400 font-medium mb-1 block">Username</label>
+                    <input type="text" id="login-user" placeholder="Masukkan username..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-500 text-white font-medium">
+                </div>
+                <div>
+                    <label class="text-xs text-slate-400 font-medium mb-1 block">Password</label>
+                    <input type="password" id="login-pass" placeholder="Masukkan password..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-500 text-white font-medium">
+                </div>
+                <div class="flex items-center justify-between text-xs">
+                    <label class="flex items-center space-x-2 cursor-pointer">
+                        <input type="checkbox" id="remember-me" class="w-4 h-4 rounded text-blue-600 bg-slate-900 border-slate-700">
+                        <span class="text-slate-300">Ingat Saya</span>
+                    </label>
+                </div>
+                <button onclick="handleLogin()" class="w-full bg-blue-600 hover:bg-blue-500 active:scale-95 text-white font-bold py-3.5 rounded-xl shadow-lg shadow-blue-600/30 transition-all">MASUK APLIKASI</button>
+            </div>
+        </div>
+
+        <!-- TOP BAR (PERSIS SEPERTI DI VIDEO/SCREENSHOT) -->
+        <div class="px-5 pt-5 pb-3 flex items-center justify-between bg-white border-b border-slate-100 z-10 shadow-xs">
+            <div class="flex items-center space-x-2.5">
+                <div class="w-8 h-8 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold shadow-md shadow-blue-500/20">
+                    <i class="fa-solid fa-water text-xs"></i>
+                </div>
+                <div>
+                    <h2 class="font-bold text-xs text-slate-900 leading-tight">Wa Badak</h2>
